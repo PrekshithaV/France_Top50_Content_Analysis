@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Node (only relevant if you ran npm install locally for the docx scripts)
+node_modules/
+
+# Streamlit
+.streamlit/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Temp preview files (generated when checking docx output, not deliverables)
+*.pdf
+page-*.jpg
+exec_page-*.jpg
