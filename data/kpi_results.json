@@ -1,0 +1,86 @@
+{
+  "explicit_share_pct": 56.3,
+  "clean_share_pct": 43.7,
+  "clean_dominance_ratio": 0.78,
+  "avg_popularity_explicit": 73.3,
+  "avg_popularity_clean": 80.9,
+  "explicit_pct_by_tier": {
+    "Top 10": 62.4,
+    "Top 25": 54.5,
+    "Top 50": 54.8
+  },
+  "single_share_pct": 47.1,
+  "album_share_pct": 52.9,
+  "single_album_ratio": 0.89,
+  "avg_popularity_single": 80.8,
+  "avg_popularity_album": 73.0,
+  "format_pct_by_tier": {
+    "album": {
+      "Top 10": 49.3,
+      "Top 25": 48.9,
+      "Top 50": 56.8
+    },
+    "single": {
+      "Top 10": 50.7,
+      "Top 25": 51.1,
+      "Top 50": 43.2
+    }
+  },
+  "album_size_distribution_pct": {
+    "Single Track": 40.8,
+    "Medium Album (11-20)": 38.9,
+    "Small Album (2-10)": 13.2,
+    "Large Album (20+)": 7.0
+  },
+  "avg_popularity_by_album_size": {
+    "Large Album (20+)": 68.7,
+    "Medium Album (11-20)": 73.1,
+    "Single Track": 80.8,
+    "Small Album (2-10)": 78.6
+  },
+  "correlation_total_tracks_popularity": -0.343,
+  "album_size_impact_index": 0.85,
+  "avg_duration_min": 3.09,
+  "median_duration_min": 3.0,
+  "duration_bucket_distribution_pct": {
+    "Medium (2.5-3.5 min)": 64.0,
+    "Long (>3.5 min)": 23.3,
+    "Short (<2.5 min)": 12.7
+  },
+  "avg_popularity_by_duration_bucket": {
+    "Long (>3.5 min)": 79.0,
+    "Medium (2.5-3.5 min)": 75.7,
+    "Short (<2.5 min)": 77.1
+  },
+  "avg_duration_by_tier": {
+    "Top 10": 3.09,
+    "Top 25": 3.08,
+    "Top 50": 3.1
+  },
+  "content_profile_by_tier": {
+    "Top 10": {
+      "explicit_pct": 62.4,
+      "single_pct": 50.7,
+      "avg_duration_min": 3.09,
+      "avg_total_tracks": 8.0,
+      "avg_popularity": 78.3
+    },
+    "Top 25": {
+      "explicit_pct": 54.5,
+      "single_pct": 51.1,
+      "avg_duration_min": 3.08,
+      "avg_total_tracks": 8.4,
+      "avg_popularity": 77.8
+    },
+    "Top 50": {
+      "explicit_pct": 56.3,
+      "single_pct": 47.1,
+      "avg_duration_min": 3.09,
+      "avg_total_tracks": 9.0,
+      "avg_popularity": 76.6
+    }
+  },
+  "content_acceptance_score_clean": 24.84,
+  "content_acceptance_score_explicit": 26.01,
+  "content_acceptance_score_overall": 25.5
+}
